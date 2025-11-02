@@ -1,0 +1,17 @@
+export type { SvgIconProps } from "@mui/material";
+export { default as OutlineLocation } from "@mui/icons-material/FmdGoodOutlined";
+export { default as SearchOutlinedIcon } from "@mui/icons-material/SearchOutlined";
+export { default as Profile } from "@mui/icons-material/PermIdentityOutlined";
+export { default as Wishlist } from "@mui/icons-material/FavoriteBorderOutlined";
+export { default as ShoppingCart } from "@mui/icons-material/ShoppingCartOutlined";
+export { default as DarkMode } from "@mui/icons-material/DarkModeOutlined";
+export { default as LightMode } from "@mui/icons-material/LightModeOutlined";
+export { default as Close } from "@mui/icons-material/CloseOutlined";
+export { default as Home } from "@mui/icons-material/HomeOutlined";
+export { default as People } from "@mui/icons-material/PeopleOutlineOutlined";
+export { default as Products } from "@mui/icons-material/Inventory2Outlined";
+export { default as Shipping } from "@mui/icons-material/LocalShippingOutlined";
+export { default as RightArrow } from "@mui/icons-material/ChevronRightOutlined";
+export { default as ArrowLeft } from "@mui/icons-material/KeyboardArrowLeftOutlined";
+export { default as Camera } from "@mui/icons-material/CameraOutlined";
+export { default as Name } from '@mui/icons-material/BadgeOutlined';
